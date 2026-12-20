@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "current_feature": "vector-search-basic",
+  "features": [
+    {
+      "id": "vector-search-basic",
+      "title": "Basic vector search endpoint",
+      "status": "done",
+      "acceptance": [
+        "POST /api/v1/search returns nearest neighbors",
+        "Response includes vector IDs and similarity scores"
+      ],
+      "implementation": ["app/main.py: search endpoint"],
+      "tests": ["tests/test_search.py"]
+    },
+    {
+      "id": "vector-store-init",
+      "title": "In-memory vector store initialization",
+      "status": "done",
+      "acceptance": ["Store vectors by ID", "Retrieve vectors by ID"],
+      "implementation": ["app/store.py: VectorStore class"],
+      "tests": ["tests/test_store.py"]
+    }
+  ],
+  "created": "2026-12-20"
+}
